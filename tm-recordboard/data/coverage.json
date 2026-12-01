@@ -1,0 +1,44 @@
+{
+  "standing_tracks": 2943,
+  "tracks_with_observations": 303,
+  "tracks_by_minimum_distinct_observation_dates": {
+    "2": 133,
+    "3": 73,
+    "5": 41
+  },
+  "nonmissing_fields": {
+    "standing": {
+      "mapUid": 2943,
+      "mapName": 2943,
+      "player": 2943,
+      "scoreMs": 2943,
+      "date": 2943,
+      "ageDays": 2943,
+      "campaign": 2943,
+      "link": 2943,
+      "timeSec": 2943
+    },
+    "observations": {
+      "mapUid": 742,
+      "mapName": 742,
+      "player": 742,
+      "scoreMs": 742,
+      "date": 742,
+      "ageDays": 742,
+      "campaign": 742,
+      "link": 742,
+      "timeSec": 742,
+      "previousTime": 742,
+      "previousPlayer": 742,
+      "daysStanding": 742,
+      "improvement": 742,
+      "changeDate": 742
+    }
+  },
+  "age_range_days": [
+    0,
+    2289
+  ],
+  "standing_players": 551,
+  "standing_campaigns": 102
+}

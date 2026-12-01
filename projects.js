@@ -2,6 +2,12 @@
    publication, source, extra. Only include verified URLs. Thumbnails are actual
    application screenshots; projects without screenshots use a compact entry. */
 const PROJECTS = [
+  {id:'tm-recordboard',name:'Trackmania World Records',category:'Interactive data visualization',kind:'webapp',
+    description:'Explore who holds the fastest times in Trackmania, how long records stand, and when the tracker detects a faster run.',
+    tags:['JavaScript','D3','Data visualization'],
+    image:'assets/tm-recordboard.webp',imageAlt:'Trackmania World Records dashboard showing holder rankings, campaign comparisons, and weekly record improvements',imageFit:'contain',
+    demo:'tm-recordboard/',
+    note:'An unofficial archive based on the October 11, 2026 snapshot. The tracker checks periodically, so the improvement history can miss changes between checks.'},
   {id:'trackback',name:'Trackback',category:'Music discovery',kind:'webapp',
     description:'Find videos that credit your music. Search YouTube descriptions for artist names, aliases and tracks, inspect the evidence, and verify credits.',
     tags:['Python','FastAPI','React','SQLite FTS5'],image:'assets/trackback-index.png',imageAlt:'Trackback index dashboard showing 3,534 indexed descriptions, 1,056 channels, and evidence scoring rules',imageFit:'contain',

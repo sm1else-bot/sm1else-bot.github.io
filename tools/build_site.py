@@ -17,7 +17,7 @@ for name in ("styles.css", "projects.js", "app.js"):
 shutil.copyfile(ROOT / "favicon.svg", SITE / "favicon.svg")
 shutil.copytree(ROOT / "assets", SITE / "assets", dirs_exist_ok=True)
 shutil.copytree(ROOT / "trackback", SITE / "trackback", dirs_exist_ok=True)
-for folder in ("helix", "helix_old", "slackologics"):
+for folder in ("helix", "helix_old", "slackologics", "tm-recordboard"):
     shutil.copytree(ROOT / folder, SITE / folder, dirs_exist_ok=True)
 # Version the new prototype assets while preserving the archived HTML.
 prototype = SITE / "helix" / "index.html"

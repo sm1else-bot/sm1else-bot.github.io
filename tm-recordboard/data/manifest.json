@@ -1,0 +1,29 @@
+{
+  "source_repository": "https://github.com/naczo5/tmrecords",
+  "source_revision": "0d768b9566a9566d80271bb3b0da1eb135f92679",
+  "snapshot_utc": "2026-10-11T05:51:48Z",
+  "source_files": {
+    "records.json": "https://raw.githubusercontent.com/naczo5/tmrecords/0d768b9566a9566d80271bb3b0da1eb135f92679/site/data/records.json",
+    "recent_changes.json": "https://raw.githubusercontent.com/naczo5/tmrecords/0d768b9566a9566d80271bb3b0da1eb135f92679/site/data/recent_changes.json",
+    "metadata.json": "https://raw.githubusercontent.com/naczo5/tmrecords/0d768b9566a9566d80271bb3b0da1eb135f92679/site/data/metadata.json"
+  },
+  "sha256": {
+    "records.json": "1b949253da60f94af196e43ce0e70ac7b91017b9ba1369c881d660a4dd715889",
+    "recent_changes.json": "44df24ae3ceef7d7d61865f97d3d34df13489eba7eb3be578a048b8b42e853f1",
+    "metadata.json": "75a2c4264eb0ccedb50eb80adff7fa70c89b2237282a54bb9e156fbf68496d75"
+  },
+  "records_count": 2943,
+  "recent_changes_count": 742,
+  "distinct_record_holders": 551,
+  "record_types": {
+    "Track of the Day": 2293,
+    "Seasonal Campaign": 650
+  },
+  "notes": [
+    "records.csv contains one standing world record per map at the snapshot date.",
+    "recent_changes.csv is an observed, incomplete change log; it is NOT full historical record progression.",
+    "ageDays, daysStanding, and other durations are as captured by the source; do not update ages silently.",
+    "Times are given in integer milliseconds and/or floating-point seconds; use scoreMs for precision.",
+    "Academic dashboard must credit the upstream record tracker and official data source."
+  ]
+}
