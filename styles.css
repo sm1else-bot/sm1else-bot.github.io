@@ -80,3 +80,6 @@ main{max-width:1440px;padding-top:34px;padding-bottom:52px}
 .project-media img{object-fit:cover;object-position:center top}
 .tags button{min-height:24px}
 .card-actions>a,.card-actions>button{display:inline-flex;align-items:center;min-height:24px}
+
+.project-media picture{display:block;width:100%;height:100%}
+[data-project=tm-recordboard] .project-media img{background:#111a25;object-position:center}

@@ -5,7 +5,7 @@ const PROJECTS = [
   {id:'tm-recordboard',name:'Trackmania World Records',category:'Interactive data visualization',kind:'webapp',
     description:'Explore who holds the fastest times in Trackmania, how long records stand, and when the tracker detects a faster run.',
     tags:['JavaScript','D3','Data visualization'],
-    image:'assets/tm-recordboard.webp',imageAlt:'Trackmania World Records dashboard showing holder rankings, campaign comparisons, and weekly record improvements',imageFit:'contain',
+    image:'assets/tm-recordboard-detail.webp',mobileImage:'assets/tm-recordboard-detail-mobile.webp',imageAlt:'Close-up of Trackmania world record holder rankings',imageFit:'contain',
     demo:'tm-recordboard/',
     note:'An unofficial archive based on the October 11, 2026 snapshot. The tracker checks periodically, so the improvement history can miss changes between checks.'},
   {id:'trackback',name:'Trackback',category:'Music discovery',kind:'webapp',
