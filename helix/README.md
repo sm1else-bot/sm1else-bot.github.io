@@ -1,7 +1,7 @@
 # Helix exhibition — first-viewport prototype
 
 Scope: only the opening viewport and its six-stage artifact selector are implemented.
-The existing case study is preserved byte-for-byte under ../helix_old/.
+The existing case study is preserved under ../helix_old/, with page titles and favicon links maintained alongside the rest of the site.
 No engineering or collaboration page has been implemented. Their compositions below
 are proposals for review, not claims of working navigation.
 
