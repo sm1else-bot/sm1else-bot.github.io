@@ -14,7 +14,7 @@ const base=process.env.SITE_URL||'http://127.0.0.1:8770/';
  await card.locator('img').evaluate(img=>img.decode());
  await card.locator('.preview-action').click();
  await page.frameLocator('#preview-frame').getByRole('button',{name:'Play Recording',exact:true}).waitFor();
- await page.locator('#preview-close').click();assert.equal(await page.locator('#preview-frame').getAttribute('src'),'about:blank');
+ await page.locator('#preview-close').click();await page.waitForFunction(()=>document.getElementById('preview-frame').getAttribute('src')==='about:blank');assert.equal(await page.locator('#preview-frame').getAttribute('src'),'about:blank');
  await page.locator('#search').fill('refract');assert.equal(await page.locator('.project-card').count(),1);
  await page.locator('#list-view').click();assert.equal(await page.locator('[data-project="refract"]').count(),1);
  await page.locator('#grid-view').click();await page.locator('#search').fill('');
