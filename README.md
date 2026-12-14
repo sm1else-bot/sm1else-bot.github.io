@@ -25,3 +25,5 @@ The collection contains TRIAGE, Mozhi and WebOS Snow. TRIAGE links to the static
 ## Browser checks
 
 Install Playwright as a development tool (`npm install --no-save playwright`, then `npx playwright install chromium`) and run `node tests/browser.cjs` against a local server on port 8770. Set `SITE_URL` for another server, or `MOZHI_TEST_BROWSER` to use an existing Chrome executable. Checks cover the project catalog, links, browsing state, filters, a real interpreter preview, cleanup, and responsive layouts.
+
+Refract is listed in the shared catalog with a screenshot, in-site preview, source link and direct Execution Lab link. Its application is published by the separate `refract` repository under `/refract/`; this site links to that deployment.

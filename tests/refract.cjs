@@ -1,0 +1,27 @@
+const {chromium}=require('playwright');
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const base=process.env.SITE_URL||'http://127.0.0.1:8770/';
+(async()=>{
+ const browser=await chromium.launch();const page=await browser.newPage({viewport:{width:1440,height:1000},reducedMotion:'reduce'});
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ if(new URL(base).hostname==='127.0.0.1')await page.route('**/refract/',route=>route.fulfill({status:302,headers:{location:'https://projects.jessenth.com/refract/'}}));
+ await page.goto(base);const card=page.locator('[data-project="refract"]');await card.waitFor();
+ assert.equal(await page.locator('.project-card').count(),7);
+ assert.equal(await card.locator('.primary-action').getAttribute('href'),'refract/');
+ assert.equal(await card.getByRole('link',{name:'Execution Lab',exact:true}).getAttribute('href'),'refract/lab/');
+ assert.equal(await card.getByRole('link',{name:'Source ↗',exact:true}).getAttribute('href'),'https://github.com/sm1else-bot/refract');
+ await card.locator('img').evaluate(img=>img.decode());
+ await card.locator('.preview-action').click();
+ await page.frameLocator('#preview-frame').getByRole('button',{name:'Play Recording',exact:true}).waitFor();
+ await page.locator('#preview-close').click();assert.equal(await page.locator('#preview-frame').getAttribute('src'),'about:blank');
+ await page.locator('#search').fill('refract');assert.equal(await page.locator('.project-card').count(),1);
+ await page.locator('#list-view').click();assert.equal(await page.locator('[data-project="refract"]').count(),1);
+ await page.locator('#grid-view').click();await page.locator('#search').fill('');
+ fs.mkdirSync('test-results',{recursive:true});await page.screenshot({path:'test-results/refract-gallery.png',fullPage:true});
+ await page.setViewportSize({width:390,height:844});await card.scrollIntoViewIfNeeded();
+ assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
+ if(errors.length)throw Error(errors.join('\n'));
+ console.log('Refract card, screenshot, live preview, launch/Lab/source links, search, list view and mobile layout verified: '+base);
+ await browser.close();
+})().catch(e=>{console.error(e);process.exit(1)});
