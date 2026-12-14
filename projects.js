@@ -5,7 +5,7 @@ const PROJECTS = [
   {id:'interchange',name:'Interchange',category:'Urban transit research',kind:'webapp',
     description:'An interactive research platform for benchmarking urban transit infrastructure across cities through standardized geography, network visualization and normalized metrics.',
     tags:['JavaScript','Svelte','MapLibre','D3','Geospatial analysis'],
-    image:'assets/interchange.webp',imageAlt:'Interchange comparing New York and Paris rail networks on equal-scale maps with standardized urban boundaries',imageFit:'contain',
+    image:'assets/interchange.webp',imageAlt:'Interchange comparing New York and Paris rail networks on equal-scale maps with standardized urban boundaries',
     demo:'interchange/',source:'https://github.com/sm1else-bot/interchange',
     note:'Currently under development. New York, Paris and Chennai, with more cities to come.'},
   {id:'tm-recordboard',name:'Trackmania World Records',category:'Interactive data visualization',kind:'webapp',
