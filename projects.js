@@ -2,6 +2,12 @@
    publication, source, extra. Only include verified URLs. Thumbnails are actual
    application screenshots; projects without screenshots use a compact entry. */
 const PROJECTS = [
+  {id:'interchange',name:'Interchange',category:'Urban transit research',kind:'webapp',
+    description:'An interactive research platform for benchmarking urban transit infrastructure across cities through standardized geography, network visualization and normalized metrics.',
+    tags:['JavaScript','Svelte','MapLibre','D3','Geospatial analysis'],
+    image:'assets/interchange.webp',imageAlt:'Interchange comparing New York and Paris rail networks on equal-scale maps with standardized urban boundaries',imageFit:'contain',
+    demo:'interchange/',source:'https://github.com/sm1else-bot/interchange',
+    note:'Currently under development. New York, Paris and Chennai, with more cities to come.'},
   {id:'tm-recordboard',name:'Trackmania World Records',category:'Interactive data visualization',kind:'webapp',
     description:'Explore who holds the fastest times in Trackmania, how long records stand, and when the tracker detects a faster run.',
     tags:['JavaScript','D3','Data visualization'],

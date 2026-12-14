@@ -18,7 +18,7 @@ There is no application backend. A small standard-library Python build (`python 
 
 ## Hosting
 
-GitHub Actions publishes these static files on pushes to `main`. Project implementations stay in their own repositories. No custom domain is configured yet. Once DNS is ready, configure `projects.jessenth.com` on this repository's Pages settings; leave individual project repositories' custom domains empty to inherit the account domain.
+GitHub Actions publishes these static files on pushes to `main`. This account Pages repository uses `projects.jessenth.com`. Project implementations stay in their own repositories and inherit the account domain when their own Pages custom-domain setting is empty.
 
 The collection contains TRIAGE, Mozhi and WebOS Snow. TRIAGE links to the static engineering case study at `triageplus/`; its interactive workstation demo is coming soon. The private application repository is separate. WebOS Snow links to its existing deployment at webos.jessenth.com and uses a screenshot supplied by the project author.
 
@@ -27,3 +27,5 @@ The collection contains TRIAGE, Mozhi and WebOS Snow. TRIAGE links to the static
 Install Playwright as a development tool (`npm install --no-save playwright`, then `npx playwright install chromium`) and run `node tests/browser.cjs` against a local server on port 8770. Set `SITE_URL` for another server, or `MOZHI_TEST_BROWSER` to use an existing Chrome executable. Checks cover the project catalog, links, browsing state, filters, a real interpreter preview, cleanup, and responsive layouts.
 
 Refract is listed in the shared catalog with a screenshot, in-site preview, source link and direct Execution Lab link. Its application is published by the separate `refract` repository under `/refract/`; this site links to that deployment.
+
+Interchange is published by its own repository at `/interchange/`. Its catalog entry uses a screenshot captured from the live app, an in-site preview, and a source link. The static app compares New York, Paris and Chennai using standardized urban boundaries, rail and bus networks, and normalized metrics.
